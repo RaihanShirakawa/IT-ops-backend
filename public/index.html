@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Bank Mega App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="%PUBLIC_URL%/avatar.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+
+    <!-- Watson Orchestrate Chat Config -->
+    <script>
+      window.wxOConfiguration = {
+        orchestrationID: "20250822-1032-3884-906c-d7273e8b8b10_20250828-0406-4861-30ab-117921ef57e3",
+        hostURL: "https://eu-central-1.dl.watson-orchestrate.ibm.com",
+        rootElementID: "root",
+        showLauncher: true,
+        chatOptions: {
+            agentId: "559ffae1-e54b-4c33-bd1a-3f29a92a6470",
+            agentEnvironmentId: "a8764a1c-25b7-4419-90fb-3d0812b0f87e"
+        },
+        layout: {
+          form: "float",
+          showOrchestrateHeader: false,
+          width: "600px",
+          height: "600px"
+        }
+      };
+
+      setTimeout(function () {
+        const script = document.createElement("script");
+        script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+        script.addEventListener("load", function () {
+          wxoLoader.init().then((instance) => {
+            // Listen to messages from the Assistant
+            instance.on("message:received", (payload) => {
+              const text = payload?.data?.message?.output?.generic?.[0]?.text;
+              if (text) {
+                console.log("[Orchestrate] Assistant said:", text);
+                const event = new CustomEvent("assistantMessage", { detail: text.toLowerCase() });
+                window.dispatchEvent(event);
+              }
+            });
+          });
+        });
+        document.head.appendChild(script);
+      }, 0);
+    </script>
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <div id="wxo-chat-container"></div> <!-- Chat container -->
+  </body>
+</html>

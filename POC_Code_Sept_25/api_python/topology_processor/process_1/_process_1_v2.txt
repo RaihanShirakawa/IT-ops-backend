@@ -1,0 +1,415 @@
+```json
+{
+  "generated_topology": {
+    "components": [
+      {
+        "instance_id": "COBS-MEMOAPP-141988",
+        "key": "COBS-MEMOAPP-141988",
+        "text": "COBS-MEMOAPP-141988",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.19.88",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "COBS-MEMOAPP-141988",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-BDSTELLERAPP2DC-1419157",
+        "key": "ITEC-BDSTELLERAPP2DC-1419157",
+        "text": "ITEC-BDSTELLERAPP2DC-1419157",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.19.157",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITEC-BDSTELLERAPP2DC-1419157",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRCTOP-141638",
+        "key": "ITSO-JMPSVRCTOP-141638",
+        "text": "ITSO-JMPSVRCTOP-141638",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.16.38",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITSO-JMPSVRCTOP-141638",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-ADBACKUP01-202125140",
+        "key": "ITSO-ADBACKUP01-202125140",
+        "text": "ITSO-ADBACKUP01-202125140",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.202.125.140",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITSO-ADBACKUP01-202125140",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-PDSCORENEW-141911",
+        "key": "ITEC-PDSCORENEW-141911",
+        "text": "ITEC-PDSCORENEW-141911",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.19.11",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITEC-PDSCORENEW-141911",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "COBS-GLAUAPP-1418209",
+        "key": "COBS-GLAUAPP-1418209",
+        "text": "COBS-GLAUAPP-1418209",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.18.209",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "COBS-GLAUAPP-1418209",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "COBS-FIMDPRODNEW-1542154",
+        "key": "COBS-FIMDPRODNEW-1542154",
+        "text": "COBS-FIMDPRODNEW-1542154",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.15.42.154",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "COBS-FIMDPRODNEW-1542154",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-PILOTBDSTELLER01-1419176",
+        "key": "ITEC-PILOTBDSTELLER01-1419176",
+        "text": "ITEC-PILOTBDSTELLER01-1419176",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.19.176",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITEC-PILOTBDSTELLER01-1419176",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-CRMAPPPROD02-1418199",
+        "key": "ITEC-CRMAPPPROD02-1418199",
+        "text": "ITEC-CRMAPPPROD02-1418199",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.18.199",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITEC-CRMAPPPROD02-1418199",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-ADBACKUP09-202125142",
+        "key": "ITSO-ADBACKUP09-202125142",
+        "text": "ITSO-ADBACKUP09-202125142",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.202.125.142",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITSO-ADBACKUP09-202125142",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-OUTGOINGREMITTANCE-141884",
+        "key": "ITEC-OUTGOINGREMITTANCE-141884",
+        "text": "ITEC-OUTGOINGREMITTANCE-141884",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.18.84",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITEC-OUTGOINGREMITTANCE-141884",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-SENDBLAST1-103754",
+        "key": "ITSO-SENDBLAST1-103754",
+        "text": "ITSO-SENDBLAST1-103754",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.103.7.54",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITSO-SENDBLAST1-103754",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-SMTPBLAST02-103735",
+        "key": "ITSO-SMTPBLAST02-103735",
+        "text": "ITSO-SMTPBLAST02-103735",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.103.7.35",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITSO-SMTPBLAST02-103735",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-FortiManager-VM64-1419140",
+        "key": "ITEC-FortiManager-VM64-1419140",
+        "text": "ITEC-FortiManager-VM64-1419140",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.19.140",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITEC-FortiManager-VM64-1419140",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-DMSAPP-1417182",
+        "key": "ITEC-DMSAPP-1417182",
+        "text": "ITEC-DMSAPP-1417182",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.17.182",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITEC-DMSAPP-1417182",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-SMTPBLAST03-103736",
+        "key": "ITSO-SMTPBLAST03-103736",
+        "text": "ITSO-SMTPBLAST03-103736",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.103.7.36",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITSO-SMTPBLAST03-103736",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-MINITATM-1418221",
+        "key": "ITEC-MINITATM-1418221",
+        "text": "ITEC-MINITATM-1418221",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.18.221",
+          "type": "Application",
+          "category": "Software",
+          "reconciliation_identity": "none",
+          "class_id": "none",
+          "name": "ITEC-MINITATM-1418221",
+          "description": "none"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "from": "172.29.238.54",
+        "key": "REL-172.29.238.54-COBS-MEMOAPP-141988",
+        "to": "COBS-MEMOAPP-141988",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.19.10.10",
+        "key": "REL-10.19.10.10-ITEC-BDSTELLERAPP2DC-1419157",
+        "to": "ITEC-BDSTELLERAPP2DC-1419157",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.14.16.13",
+        "key": "REL-10.14.16.13-ITSO-JMPSVRCTOP-141638",
+        "to": "ITSO-JMPSVRCTOP-141638",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "12.1.138.22",
+        "key": "REL-12.1.138.22-ITSO-ADBACKUP01-202125140",
+        "to": "ITSO-ADBACKUP01-202125140",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "172.70.70.62",
+        "key": "REL-172.70.70.62-ITEC-PDSCORENEW-141911",
+        "to": "ITEC-PDSCORENEW-141911",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.91.230.74",
+        "key": "REL-10.91.230.74-ITSO-ADBACKUP09-202125142",
+        "to": "ITSO-ADBACKUP09-202125142",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "172.29.99.132",
+        "key": "REL-172.29.99.132-COBS-GLAUAPP-1418209",
+        "to": "COBS-GLAUAPP-1418209",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.11.5.55",
+        "key": "REL-10.11.5.55-COBS-FIMDPRODNEW-1542154",
+        "to": "COBS-FIMDPRODNEW-1542154",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "172.29.239.3",
+        "key": "REL-172.29.239.3-ITEC-PILOTBDSTELLER01-1419176",
+        "to": "ITEC-PILOTBDSTELLER01-1419176",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.17.5.31",
+        "key": "REL-10.17.5.31-ITEC-CRMAPPPROD02-1418199",
+        "to": "ITEC-CRMAPPPROD02-1418199",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "172.70.39.3",
+        "key": "REL-172.70.39.3-ITEC-PDSCORENEW-141911",
+        "to": "ITEC-PDSCORENEW-141911",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.14.18.84",
+        "key": "REL-10.14.18.84-unknown",
+        "to": "unknown",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.103.7.55",
+        "key": "REL-10.103.7.55-ITSO-SENDBLAST1-103754",
+        "to": "ITSO-SENDBLAST1-103754",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.103.7.35",
+        "key": "REL-10.103.7.35-unknown",
+        "to": "unknown",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.14.19.140",
+        "key": "REL-10.14.19.140-unknown",
+        "to": "unknown",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "172.70.69.92",
+        "key": "REL-172.70.69.92-ITEC-DMSAPP-1417182",
+        "to": "ITEC-DMSAPP-1417182",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.103.7.36",
+        "key": "REL-10.103.7.36-unknown",
+        "to": "unknown",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.91.164.219",
+        "key": "REL-10.91.164.219-ITSO-ADBACKUP09-202125142",
+        "to": "ITSO-ADBACKUP09-202125142",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.35.41.22",
+        "key": "REL-10.35.41.22-ITEC-MINITATM-1418221",
+        "to": "ITEC-MINITATM-1418221",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      }
+    ]
+  }
+}
+```<|eot_id|>

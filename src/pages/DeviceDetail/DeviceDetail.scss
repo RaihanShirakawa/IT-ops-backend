@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.device-realtion-container {
+  border-radius: 8px;
+  border: 1px solid var(--Border-border-subtle-00, #e0e0e0);
+  background: #fff;
+}
+
+.left-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.right-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.secondary-text-answer {
+  color: var(--Text-text-secondary, #525252);
+  font-family: "Myriad Pro";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.secondary-text {
+  color: var(--Text-text-secondary, #525252);
+  font-family: "Myriad Pro";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.container-details {
+  display: flex;
+  flex-direction: row;
+  gap: 8rem;
+}
+
+.upload-document-container {
+  margin: 3rem 5rem 2rem 5rem;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid var(--Border-border-subtle-00, #e0e0e0);
+  background: #fff;
+}
+
+.application-container {
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  border: 0.5px solid var(--Border-border-subtle-00, #e0e0e0);
+  background: var(--Sequential-mono-discrete-Blue-10, #edf5ff);
+  display: flex;
+  gap: 10px;
+  padding: 0.5rem;
+}
+
+.application-text {
+  margin-top: 0.5rem;
+  color: var(--Default-Neutral-Black, #000);
+  font-family: "Myriad Pro";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.view-device {
+  display: flex;
+  width: 90%;
+  height: 1.75rem;
+  padding: 1rem;
+  justify-content: center;
+  align-items: center;
+  gap: 0.625rem;
+  flex-shrink: 0;
+  background: var(--mandiri-blue-01, #003a70);
+  color: #fff;
+  font-family: "Myriad Pro";
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  border: none;
+}

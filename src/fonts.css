@@ -1,0 +1,15 @@
+/* src/fonts.css */
+@font-face {
+    font-family: 'Myriad Pro';
+    src: url('./assets/fonts/MYRIADPRO-REGULAR.OTF') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+  
+@font-face {
+    font-family: 'Myriad Pro Bold';
+    src: url('./assets/fonts/MYRIADPRO-BOLD.OTF') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+  

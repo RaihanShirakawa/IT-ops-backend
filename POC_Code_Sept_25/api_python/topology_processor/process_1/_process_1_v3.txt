@@ -1,0 +1,470 @@
+```json
+{
+  "generated_topology": {
+    "components": [
+      {
+        "instance_id": "COBS-OPCL1-1188212",
+        "key": "COBS-OPCL1-1188212",
+        "text": "10.11.88.212",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "COBS-OPCL1-1188212",
+          "description": "Source IP Address: 10.11.88.212"
+        }
+      },
+      {
+        "instance_id": "COBS-LHBUPROD-11555",
+        "key": "COBS-LHBUPROD-11555",
+        "text": "10.11.5.55",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "COBS-LHBUPROD-11555",
+          "description": "Destination IP Address: 10.11.5.55"
+        }
+      },
+      {
+        "instance_id": "ITEC-PDSCORENEW-141911",
+        "key": "ITEC-PDSCORENEW-141911",
+        "text": "10.14.19.11",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITEC-PDSCORENEW-141911",
+          "description": "Destination IP Address: 10.14.19.11"
+        }
+      },
+      {
+        "instance_id": "ITSO-FORTIPROXYSTU-202310",
+        "key": "ITSO-FORTIPROXYSTU-202310",
+        "text": "10.202.3.10",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITSO-FORTIPROXYSTU-202310",
+          "description": "Source IP Address: 10.202.3.10"
+        }
+      },
+      {
+        "instance_id": "ITSO-ADBACKUP01-202125140",
+        "key": "ITSO-ADBACKUP01-202125140",
+        "text": "10.202.125.140",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITSO-ADBACKUP01-202125140",
+          "description": "Destination IP Address: 10.202.125.140"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRNTOP-141639",
+        "key": "ITSO-JMPSVRNTOP-141639",
+        "text": "10.14.16.39",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITSO-JMPSVRNTOP-141639",
+          "description": "Source IP Address: 10.14.16.39"
+        }
+      },
+      {
+        "instance_id": "ITEC-NEWSPECTRUMAPPPROD-119091",
+        "key": "ITEC-NEWSPECTRUMAPPPROD-119091",
+        "text": "10.11.90.91",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITEC-NEWSPECTRUMAPPPROD-119091",
+          "description": "Destination IP Address: 10.11.90.91"
+        }
+      },
+      {
+        "instance_id": "ITEC-OUTGOINGREMITTANCE-141884",
+        "key": "ITEC-OUTGOINGREMITTANCE-141884",
+        "text": "10.14.18.84",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITEC-OUTGOINGREMITTANCE-141884",
+          "description": "Source IP Address: 10.14.18.84"
+        }
+      },
+      {
+        "instance_id": "COBS-APPMSMA-1417124",
+        "key": "COBS-APPMSMA-1417124",
+        "text": "10.14.17.124",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "COBS-APPMSMA-1417124",
+          "description": "Destination IP Address: 10.14.17.124"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRBSPM-1416144",
+        "key": "ITSO-JMPSVRBSPM-1416144",
+        "text": "10.14.16.144",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITSO-JMPSVRBSPM-1416144",
+          "description": "Source IP Address: 10.14.16.144"
+        }
+      },
+      {
+        "instance_id": "ITSO-ADBACKUP09-202125142",
+        "key": "ITSO-ADBACKUP09-202125142",
+        "text": "10.202.125.142",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITSO-ADBACKUP09-202125142",
+          "description": "Destination IP Address: 10.202.125.142"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRCBG02-141691",
+        "key": "ITSO-JMPSVRCBG02-141691",
+        "text": "10.14.16.91",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITSO-JMPSVRCBG02-141691",
+          "description": "Source IP Address: 10.14.16.91"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRSUPPORT-141618",
+        "key": "ITSO-JMPSVRSUPPORT-141618",
+        "text": "10.14.16.18",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITSO-JMPSVRSUPPORT-141618",
+          "description": "Destination IP Address: 10.14.16.18"
+        }
+      },
+      {
+        "instance_id": "ITEC-APOSMONRPT-1417243",
+        "key": "ITEC-APOSMONRPT-1417243",
+        "text": "10.14.17.243",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITEC-APOSMONRPT-1417243",
+          "description": "Source IP Address: 10.14.17.243"
+        }
+      },
+      {
+        "instance_id": "ITEC-UMCPCE-141781",
+        "key": "ITEC-UMCPCE-141781",
+        "text": "10.14.17.81",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITEC-UMCPCE-141781",
+          "description": "Destination IP Address: 10.14.17.81"
+        }
+      },
+      {
+        "instance_id": "ITEC-ELKKIBANA-1419232",
+        "key": "ITEC-ELKKIBANA-1419232",
+        "text": "10.14.19.232",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITEC-ELKKIBANA-1419232",
+          "description": "Destination IP Address: 10.14.19.232"
+        }
+      },
+      {
+        "instance_id": "ITEC-EMXAPP-1116254",
+        "key": "ITEC-EMXAPP-1116254",
+        "text": "10.11.16.254",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITEC-EMXAPP-1116254",
+          "description": "Destination IP Address: 10.11.16.254"
+        }
+      },
+      {
+        "instance_id": "ITSO-NEWPOOLPRINT-1417100",
+        "key": "ITSO-NEWPOOLPRINT-1417100",
+        "text": "10.14.17.100",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITSO-NEWPOOLPRINT-1417100",
+          "description": "Destination IP Address: 10.14.17.100"
+        }
+      },
+      {
+        "instance_id": "ITSO-PRTGMONITORING-1417247",
+        "key": "ITSO-PRTGMONITORING-1417247",
+        "text": "10.14.17.247",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "ITSO-PRTGMONITORING-1417247",
+          "description": "Destination IP Address: 10.14.17.247"
+        }
+      },
+      {
+        "instance_id": "COBS-GCNWEBPROD-2022021",
+        "key": "COBS-GCNWEBPROD-2022021",
+        "text": "10.202.20.21",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "Unknown",
+          "type": "Unknown",
+          "category": "Unknown",
+          "reconciliation_identity": "Unknown",
+          "class_id": "Unknown",
+          "name": "COBS-GCNWEBPROD-2022021",
+          "description": "Destination IP Address: 10.202.20.21"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "from": "COBS-OPCL1-1188212",
+        "key": "REL-COBS-OPCL1-1188212-COBS-LHBUPROD-11555",
+        "to": "COBS-LHBUPROD-11555",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "172.70.70.62",
+        "key": "REL-172.70.70.62-ITEC-PDSCORENEW-141911",
+        "to": "ITEC-PDSCORENEW-141911",
+        "name": "UDP",
+        "two_way": "false"
+      },
+      {
+        "from": "ITSO-FORTIPROXYSTU-202310",
+        "key": "REL-ITSO-FORTIPROXYSTU-202310-18.196.133.135",
+        "to": "18.196.133.135",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "172.29.115.46",
+        "key": "REL-172.29.115.46-ITSO-ADBACKUP01-202125140",
+        "to": "ITSO-ADBACKUP01-202125140",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "ITSO-JMPSVRNTOP-141639",
+        "key": "REL-ITSO-JMPSVRNTOP-141639-ITSO-JMPSVRFICO02-141627",
+        "to": "ITSO-JMPSVRFICO02-141627",
+        "name": "UDP",
+        "two_way": "false"
+      },
+      {
+        "from": "12.1.158.80",
+        "key": "REL-12.1.158.80-ITEC-NEWSPECTRUMAPPPROD-119091",
+        "to": "ITEC-NEWSPECTRUMAPPPROD-119091",
+        "name": "UDP",
+        "two_way": "false"
+      },
+      {
+        "from": "ITEC-OUTGOINGREMITTANCE-141884",
+        "key": "REL-ITEC-OUTGOINGREMITTANCE-141884-10.11.6.10",
+        "to": "10.11.6.10",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "10.18.3.99",
+        "key": "REL-10.18.3.99-COBS-APPMSMA-1417124",
+        "to": "COBS-APPMSMA-1417124",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "20.189.173.6",
+        "key": "REL-20.189.173.6-ITEC-NEWSPECTRUMAPPPROD-119091",
+        "to": "ITEC-NEWSPECTRUMAPPPROD-119091",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "172.29.222.48",
+        "key": "REL-172.29.222.48-ITSO-ADBACKUP01-202125140",
+        "to": "ITSO-ADBACKUP01-202125140",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "ITSO-JMPSVRBSPM-1416144",
+        "key": "REL-ITSO-JMPSVRBSPM-1416144-COBS-MCMS-1125238",
+        "to": "COBS-MCMS-1125238",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "172.29.115.46",
+        "key": "REL-172.29.115.46-ITSO-ADBACKUP09-202125142",
+        "to": "ITSO-ADBACKUP09-202125142",
+        "name": "UDP",
+        "two_way": "false"
+      },
+      {
+        "from": "ITSO-JMPSVRCBG02-141691",
+        "key": "REL-ITSO-JMPSVRCBG02-141691-255.255.255.255",
+        "to": "255.255.255.255",
+        "name": "UDP",
+        "two_way": "false"
+      },
+      {
+        "from": "ITSO-JMPSVRCDS02-141613",
+        "key": "REL-ITSO-JMPSVRCDS02-141613-ITSO-JMPSVRSUPPORT-141618",
+        "to": "ITSO-JMPSVRSUPPORT-141618",
+        "name": "UDP",
+        "two_way": "false"
+      },
+      {
+        "from": "ITEC-APOSMONRPT-1417243",
+        "key": "REL-ITEC-APOSMONRPT-1417243-ITEC-UMCPCE-141781",
+        "to": "ITEC-UMCPCE-141781",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "10.91.164.214",
+        "key": "REL-10.91.164.214-ITEC-ELKKIBANA-1419232",
+        "to": "ITEC-ELKKIBANA-1419232",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "ITEC-NEWSPECTRUMAPPPROD-119091",
+        "key": "REL-ITEC-NEWSPECTRUMAPPPROD-119091-ITEC-EMXAPP-1116254",
+        "to": "ITEC-EMXAPP-1116254",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "172.25.0.31",
+        "key": "REL-172.25.0.31-ITSO-NEWPOOLPRINT-1417100",
+        "to": "ITSO-NEWPOOLPRINT-1417100",
+        "name": "TCP",
+        "two_way": "false"
+      },
+      {
+        "from": "ITSO-NEWPOOLPRINT-1417100",
+        "key": "REL-ITSO-NEWPOOLPRINT-1417100-ITSO-PRTGMONITORING-1417247",
+        "to": "ITSO-PRTGMONITORING-1417247",
+        "name": "UDP",
+        "two_way": "false"
+      },
+      {
+        "from": "10.33.22.22",
+        "key": "REL-10.33.22.22-COBS-GCNWEBPROD-2022021",
+        "to": "COBS-GCNWEBPROD-2022021",
+        "name": "TCP",
+        "two_way": "false"
+      }
+    ]
+  }
+}
+```

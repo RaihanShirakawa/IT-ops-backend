@@ -1,0 +1,94 @@
+.diagram-component {
+  width: inherit;
+  height: 70vh;
+  background-color: white;
+}
+
+.gojs-debug {
+  display: none !important;
+  /* Use !important to ensure it overrides */
+}
+
+.node-modal {
+  background-color: #f4f4f4;
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+.device-details-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.node-device-title {
+  margin-top: 2px;
+  color: var(--Default-Neutral-Black, #000);
+  font-family: "Myriad Pro";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.node-device-detail-form {
+  color: var(--Text-text-secondary, #525252);
+  font-family: "Myriad Pro";
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.node-device-detail-form-value {
+  color: var(--Text-text-secondary, #525252);
+  font-family: "Myriad Pro";
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.node-device-form {
+  display: 'flex';
+  justify-content: 'space-between';
+  margin-bottom: 1rem;
+}
+
+.red-tag {
+  display: inline-flex;
+  padding: 1px;
+  padding-left: 5px;
+  padding-right: 5px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 100px;
+  background: linear-gradient(0deg, #FFD7D9 0%, #FFD7D9 100%), #FFF;
+  color: var(--Alert-Red-60, var(--Default-Red-60, #DA1E28));
+  font-family: "Myriad Pro";
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.green-tag {
+  display: inline-flex;
+  padding: 1px;
+  padding-left: 5px;
+  padding-right: 5px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 10px;
+  background: var(--Green-10, #DEFBE6);
+  color: var(--Alert-Green-60, #198038);
+  font-family: "Myriad Pro";
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+  /* 228.571% */
+}

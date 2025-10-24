@@ -1,0 +1,51 @@
+{
+  "result": [
+    {
+      "NAME": "PETUNJUK TEKNIS OPERASIONAL",
+      "FILENAME": "files/internal/(Dummy)_PT_Gratifikasi.pdf",
+      "EFFECTIVE_DATE": "2023-12-00",
+      "EDITION": "2",
+      "VERSION": "2024",
+      "APPROVAL": "Lintang Gemuruh - Group Head, Policy & Procedure, Jacqueline Sitompul - Group Head, Compliance",
+      "CHUNKS": [
+        {
+          "CHUNK": "Petunjuk Teknis Operasional X2.U2.TP22. Petunjuk Teknis ini hanya boleh digunakan oleh PT Bank Mandiri (Persero) Tbk. Tidak boleh menyalin sebagian atau seluruh Petunjuk Teknis dengan bentuk atau cara apa pun Serta wajib disimpan dalam dengan tertib tanpa persetujuan tertulis dari PT Bank Mandiri (Persero) Tbk. atau karena perintah hukum.",
+          "PAGE_NUMBER": "1",
+          "ENTITY": [
+            "Petunjuk Teknis",
+            "PT Bank Mandiri",
+            "Persero",
+            "Tbk"
+          ]
+        },
+        {
+          "CHUNK": "Gratifikasi 2024 (Edisi 2)",
+          "PAGE_NUMBER": "1",
+          "ENTITY": [
+            "Gratifikasi"
+          ]
+        },
+        {
+          "CHUNK": "Deliverable Acceptance Certificate - Petunjuk Teknis Gratifikasi <br><br>DELIVERABLE ACCEPTANCE CERTIFICATE <br>Petunjuk Teknis  Gratifikasi <br><br>Date: Desember 2023 <br>Deliverable: Revisi Petunjuk Teknis Gratifikasi <br>Description: Revisi PT Gratifikasi terkait Ruang Lingkup <br>Accepted By: <br>",
+          "PAGE_NUMBER": "2",
+          "ENTITY": [
+            "Petunjuk Teknis",
+            "Gratifikasi",
+            "Deliverable Acceptance Certificate",
+            "Ruang Lingkup"
+          ]
+        },
+        {
+          "CHUNK": "Approved by IPPS <br><br>------------------------------------ <br>Lintang Gemuruh <br>Group Head <br>Policy & Procedure  <br>PT Bank Mandiri (Persero) Tbk <br><br>Approved by IPPS <br><br>------------------------------------ <br>Jacqueline Sitompul <br>Group Head <br>Compliance <br>PT Bank Mandiri (Persero) Tbk",
+          "PAGE_NUMBER": "2",
+          "ENTITY": [
+            "IPPS",
+            "Policy & Procedure",
+            "Compliance",
+            "PT Bank Mandiri (Persero) Tbk"
+          ]
+        }
+      ]
+    }
+  ]
+}

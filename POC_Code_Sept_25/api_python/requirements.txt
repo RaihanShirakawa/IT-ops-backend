@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+httpx
+sqlalchemy
+python-dotenv
+python-multipart
+langchain-ibm
+ibm-watson-machine-learning
+ibm-watsonx-ai
+python-dotenv
+websockets
+openpyxl

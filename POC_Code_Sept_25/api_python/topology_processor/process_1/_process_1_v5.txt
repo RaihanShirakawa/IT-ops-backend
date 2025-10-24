@@ -1,0 +1,599 @@
+```json
+{
+  "generated_topology": {
+    "components": [
+      {
+        "instance_id": "ITEC-PDSCORENEW-141911",
+        "key": "ITEC-PDSCORENEW-141911",
+        "text": "ITEC-PDSCORENEW-141911",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITEC-PDSCORENEW-141911",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITEC-PDSCORENEW-141911",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRCDS02-141613",
+        "key": "ITSO-JMPSVRCDS02-141613",
+        "text": "ITSO-JMPSVRCDS02-141613",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITSO-JMPSVRCDS02-141613",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITSO-JMPSVRCDS02-141613",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRVENDOR03-141676",
+        "key": "ITSO-JMPSVRVENDOR03-141676",
+        "text": "ITSO-JMPSVRVENDOR03-141676",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITSO-JMPSVRVENDOR03-141676",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITSO-JMPSVRVENDOR03-141676",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-MOBCOLLWEBDC-145045_Clone",
+        "key": "ITEC-MOBCOLLWEBDC-145045_Clone",
+        "text": "ITEC-MOBCOLLWEBDC-145045_Clone",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITEC-MOBCOLLWEBDC-145045_Clone",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITEC-MOBCOLLWEBDC-145045_Clone",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRINFRA-141616",
+        "key": "ITSO-JMPSVRINFRA-141616",
+        "text": "ITSO-JMPSVRINFRA-141616",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITSO-JMPSVRINFRA-141616",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITSO-JMPSVRINFRA-141616",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRVMADMIN-141630",
+        "key": "ITSO-JMPSVRVMADMIN-141630",
+        "text": "ITSO-JMPSVRVMADMIN-141630",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITSO-JMPSVRVMADMIN-141630",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITSO-JMPSVRVMADMIN-141630",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-ADBACKUP09-202125142",
+        "key": "ITSO-ADBACKUP09-202125142",
+        "text": "ITSO-ADBACKUP09-202125142",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITSO-ADBACKUP09-202125142",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITSO-ADBACKUP09-202125142",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-ADBACKUP01-202125140",
+        "key": "ITSO-ADBACKUP01-202125140",
+        "text": "ITSO-ADBACKUP01-202125140",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITSO-ADBACKUP01-202125140",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITSO-ADBACKUP01-202125140",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "COBS-REGLAAPP-1419172",
+        "key": "COBS-REGLAAPP-1419172",
+        "text": "COBS-REGLAAPP-1419172",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "COBS-REGLAAPP-1419172",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "COBS-REGLAAPP-1419172",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-RPASYSMON02-1419200",
+        "key": "ITSO-RPASYSMON02-1419200",
+        "text": "ITSO-RPASYSMON02-1419200",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITSO-RPASYSMON02-1419200",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITSO-RPASYSMON02-1419200",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITEC-BDSTELLERAPP2DC-1419157",
+        "key": "ITEC-BDSTELLERAPP2DC-1419157",
+        "text": "ITEC-BDSTELLERAPP2DC-1419157",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITEC-BDSTELLERAPP2DC-1419157",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITEC-BDSTELLERAPP2DC-1419157",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRCRMG-141645",
+        "key": "ITSO-JMPSVRCRMG-141645",
+        "text": "ITSO-JMPSVRCRMG-141645",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITSO-JMPSVRCRMG-141645",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITSO-JMPSVRCRMG-141645",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "ITSO-JMPSVRIBANK2-1416121",
+        "key": "ITSO-JMPSVRIBANK2-1416121",
+        "text": "ITSO-JMPSVRIBANK2-1416121",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "ITSO-JMPSVRIBANK2-1416121",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "ITSO-JMPSVRIBANK2-1416121",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "172.70.70.16",
+        "key": "172.70.70.16",
+        "text": "172.70.70.16",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "172.70.70.16",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "172.70.70.16",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.14.16.13",
+        "key": "10.14.16.13",
+        "text": "10.14.16.13",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.16.13",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.14.16.13",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.14.19.41",
+        "key": "10.14.19.41",
+        "text": "10.14.19.41",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.19.41",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.14.19.41",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.91.173.96",
+        "key": "10.91.173.96",
+        "text": "10.91.173.96",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "10.91.173.96",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.91.173.96",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "172.29.238.74",
+        "key": "172.29.238.74",
+        "text": "172.29.238.74",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "172.29.238.74",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "172.29.238.74",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.35.25.11",
+        "key": "10.35.25.11",
+        "text": "10.35.25.11",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "10.35.25.11",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.35.25.11",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "172.70.59.212",
+        "key": "172.70.59.212",
+        "text": "172.70.59.212",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "172.70.59.212",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "172.70.59.212",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.52.12.11",
+        "key": "10.52.12.11",
+        "text": "10.52.12.11",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "10.52.12.11",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.52.12.11",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.11.25.238",
+        "key": "10.11.25.238",
+        "text": "10.11.25.238",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "10.11.25.238",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.11.25.238",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.14.50.153",
+        "key": "10.14.50.153",
+        "text": "10.14.50.153",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.50.153",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.14.50.153",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.14.40.153",
+        "key": "10.14.40.153",
+        "text": "10.14.40.153",
+        "type": "Server",
+        "is_active": true,
+        "details": {
+          "item": "10.14.40.153",
+          "type": "Virtual Machine",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.14.40.153",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "172.30.255.11",
+        "key": "172.30.255.11",
+        "text": "172.30.255.11",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "172.30.255.11",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "172.30.255.11",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.52.8.21",
+        "key": "10.52.8.21",
+        "text": "10.52.8.21",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "10.52.8.21",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.52.8.21",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "10.35.41.21",
+        "key": "10.35.41.21",
+        "text": "10.35.41.21",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "10.35.41.21",
+          "type": "Client": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "10.35.41.21",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "172.60.72.19",
+        "key": "172.60.72.19",
+        "text": "172.60.72.19",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "172.60.72.19",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "172.60.72.19",
+          "description": "none"
+        }
+      },
+      {
+        "instance_id": "172.29.120.81",
+        "key": "172.29.120.81",
+        "text": "172.29.120.81",
+        "type": "Client",
+        "is_active": true,
+        "details": {
+          "item": "172.29.120.81",
+          "type": "Client",
+          "category": "Infrastructure",
+          "reconciliation_identity": "none",
+          "class_id": "BMC.CORE:BMC_COMPUTERSYSTEM",
+          "name": "172.29.120.81",
+          "description": "none"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "from": "172.70.70.16",
+        "key": "REL-172.70.70.16-ITEC-PDSCORENEW-141911-1",
+        "to": "ITEC-PDSCORENEW-141911",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "ITSO-JMPSVRCDS02-141613",
+        "key": "REL-ITSO-JMPSVRCDS02-141613-ITSO-JMPSVRVENDOR03-141676",
+        "to": "ITSO-JMPSVRVENDOR03-141676",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "ITSO-JMPSVRINFRA-141616",
+        "key": "REL-ITSO-JMPSVRINFRA-141616-ITEC-MOBCOLLWEBDC-145045_Clone",
+        "to": "ITEC-MOBCOLLWEBDC-145045_Clone",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "ITSO-JMPSVRCDS02-141613",
+        "key": "REL-ITSO-JMPSVRCDS02-141613-ITSO-JMPSVRVMADMIN-141630",
+        "to": "ITSO-JMPSVRVMADMIN-141630",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.91.173.96",
+        "key": "REL-10.91.173.96-ITSO-ADBACKUP09-202125142",
+        "to": "ITSO-ADBACKUP09-202125142",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.91.164.242",
+        "key": "REL-10.91.164.242-ITSO-ADBACKUP01-202125140",
+        "to": "ITSO-ADBACKUP01-202125140",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "172.29.238.74",
+        "key": "REL-172.29.238.74-COBS-REGLAAPP-1419172",
+        "to": "COBS-REGLAAPP-1419172",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.14.19.41",
+        "key": "REL-10.14.19.41-ITSO-RPASYSMON02-1419200",
+        "to": "ITSO-RPASYSMON02-1419200",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.35.25.11",
+        "key": "REL-10.35.25.11-ITEC-BDSTELLERAPP2DC-1419157",
+        "to": "ITEC-BDSTELLERAPP2DC-1419157",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "172.70.59.212",
+        "key": "REL-172.70.59.212-ITSO-ADBACKUP01-202125140",
+        "to": "ITSO-ADBACKUP01-202125140",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.52.12.11",
+        "key": "REL-10.52.12.11-ITEC-BDSTELLERAPP2DC-1419157",
+        "to": "ITEC-BDSTELLERAPP2DC-1419157",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.14.16.45",
+        "key": "REL-10.14.16.45-ITSO-JMPSVRINFRA-141616",
+        "to": "ITSO-JMPSVRINFRA-141616",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "172.30.255.11",
+        "key": "REL-172.30.255.11-ITSO-JMPSVRIBANK2-1416121",
+        "to": "ITSO-JMPSVRIBANK2-1416121",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.52.8.21",
+        "key": "REL-10.52.8.21-ITEC-BDSTELLERAPP2DC-1419157",
+        "to": "ITEC-BDSTELLERAPP2DC-1419157",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.35.41.21",
+        "key": "REL-10.35.41.21-ITEC-BDSTELLERAPP2DC-1419157",
+        "to": "ITEC-BDSTELLERAPP2DC-1419157",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "172.60.72.19",
+        "key": "REL-172.60.72.19-ITSO-ADBACKUP09-202125142",
+        "to": "ITSO-ADBACKUP09-202125142",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.11.25.238",
+        "key": "REL-10.11.25.238-10.14.50.153",
+        "to": "10.14.50.153",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      },
+      {
+        "from": "10.11.25.238",
+        "key": "REL-10.11.25.238-10.14.40.153",
+        "to": "10.14.40.153",
+        "name": "COMMUNICATES_WITH",
+        "two_way": "false"
+      }
+    ]
+  }
+}
+```

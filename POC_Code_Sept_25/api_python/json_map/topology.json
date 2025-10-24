@@ -1,0 +1,1916 @@
+{
+    "topology_main_process": {
+        "components": [
+            {
+                "instance_id": "OI-MOBILEAPP",
+                "key": "OI-MOBILEAPP",
+                "text": "Mobile App",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Mobile Banking Interface",
+                    "type": "Application",
+                    "category": "Software",
+                    "reconciliation_identity": "RI-MOBILE",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Mobile Banking App",
+                    "description": "Mobile channel for customer banking"
+                }
+            },
+            {
+                "instance_id": "OI-WEBAPP",
+                "key": "OI-WEBAPP",
+                "text": "Web App",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Web Banking Interface",
+                    "type": "Application",
+                    "category": "Software",
+                    "reconciliation_identity": "RI-WEB",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Web Banking App",
+                    "description": "Web channel for customer banking"
+                }
+            },
+            {
+                "instance_id": "OI-ATM",
+                "key": "OI-ATM",
+                "text": "ATM System",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "ATM System",
+                    "type": "Terminal",
+                    "category": "Software",
+                    "reconciliation_identity": "RI-ATM",
+                    "class_id": "BMC.CORE:BMC_SYSTEM",
+                    "name": "ATM Interface",
+                    "description": "Physical ATM access point"
+                }
+            },
+            {
+                "instance_id": "OI-APIGW",
+                "key": "OI-APIGW",
+                "text": "API Gateway",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "API Gateway and Load Balancer",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-GATEWAY",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "API Gateway / Load Balancer",
+                    "description": "Routes requests from channels to services"
+                }
+            },
+            {
+                "instance_id": "OI-TRANSACTION",
+                "key": "OI-TRANSACTION",
+                "text": "Transaction Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Transaction Microservice",
+                    "type": "Service",
+                    "category": "Business Logic",
+                    "reconciliation_identity": "RI-TRANSACTION",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Transaction Service",
+                    "description": "Handles financial transactions"
+                }
+            },
+            {
+                "instance_id": "OI-FRAUD",
+                "key": "OI-FRAUD",
+                "text": "Fraud Detection Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Fraud Detection Microservice",
+                    "type": "Service",
+                    "category": "Security",
+                    "reconciliation_identity": "RI-FRAUD",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Fraud Detection Service",
+                    "description": "Detects and flags suspicious transactions"
+                }
+            },
+            {
+                "instance_id": "OI-COREBANKING",
+                "key": "OI-COREBANKING",
+                "text": "Core Banking System",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Core Banking System",
+                    "type": "System",
+                    "category": "Core",
+                    "reconciliation_identity": "RI-COREBANKING",
+                    "class_id": "BMC.CORE:BMC_SYSTEM",
+                    "name": "Core Banking",
+                    "description": "Manages accounts, ledger, customer data"
+                }
+            },
+            {
+                "instance_id": "OI-CUSTDB",
+                "key": "OI-CUSTDB",
+                "text": "Customer Database",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "On-Prem Customer DB",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-CUSTDB",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Customer DB",
+                    "description": "Stores customer and account information"
+                }
+            },
+            {
+                "instance_id": "OI-CLOUDDB",
+                "key": "OI-CLOUDDB",
+                "text": "Analytics Cloud Database",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Cloud Analytics DB",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-CLOUDDB",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Cloud Analytics DB",
+                    "description": "Cloud-based storage for analytics and BI"
+                }
+            },
+            {
+                "instance_id": "OI-HARDWARE",
+                "key": "OI-HARDWARE",
+                "text": "Banking Server Cluster",
+                "type": "",
+                "is_active": true,
+                "details": {
+                    "item": "Banking Hardware Cluster",
+                    "type": "Infrastructure",
+                    "category": "Hardware",
+                    "reconciliation_identity": "RI-HARDWARE",
+                    "class_id": "BMC.CORE:BMC_COMPUTINGSYSTEM",
+                    "name": "Server Cluster",
+                    "description": "Hosts core banking and services"
+                }
+            }
+        ],
+        "relations": [
+            {
+                "from": "OI-COREBANKING",
+                "key": "REL-CORE-CUSTDB",
+                "to": "OI-CUSTDB",
+                "name": "STORES_IN_DB",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-COREBANKING",
+                "key": "REL-CORE-HW",
+                "to": "OI-HARDWARE",
+                "name": "HOSTED_ON",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-TRANSACTION",
+                "key": "REL-TRAN-CORE",
+                "to": "OI-COREBANKING",
+                "name": "USES_CORE",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-TRANSACTION",
+                "key": "REL-TRAN-CLOUD",
+                "to": "OI-CLOUDDB",
+                "name": "LOGS_TO_CLOUD",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-TRANSACTION",
+                "key": "REL-TRAN-HW",
+                "to": "OI-HARDWARE",
+                "name": "HOSTED_ON",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-FRAUD",
+                "key": "REL-FRAUD-CORE",
+                "to": "OI-COREBANKING",
+                "name": "QUERIES_CORE",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-FRAUD",
+                "key": "REL-FRAUD-CLOUD",
+                "to": "OI-CLOUDDB",
+                "name": "STORES_ANALYTICS",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-FRAUD",
+                "key": "REL-FRAUD-HW",
+                "to": "OI-HARDWARE",
+                "name": "HOSTED_ON",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-APIGW",
+                "key": "REL-API-TRANSACTION",
+                "to": "OI-TRANSACTION",
+                "name": "ROUTES_TO_SERVICE",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-APIGW",
+                "key": "REL-API-FRAUD",
+                "to": "OI-FRAUD",
+                "name": "ROUTES_TO_SERVICE",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-APIGW",
+                "key": "REL-API-HW",
+                "to": "OI-HARDWARE",
+                "name": "HOSTED_ON",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-ATM",
+                "key": "REL-ATM-API",
+                "to": "OI-APIGW",
+                "name": "CALLS_API",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-WEBAPP",
+                "key": "REL-WEB-API",
+                "to": "OI-APIGW",
+                "name": "CALLS_API",
+                "two_way": "false"
+            },
+            {
+                "from": "OI-MOBILEAPP",
+                "key": "REL-MOB-API",
+                "to": "OI-APIGW",
+                "name": "CALLS_API",
+                "two_way": "false"
+            }
+        ]
+    },
+    "topology_reporting_process": {
+        "components": [
+            {
+                "instance_id": "RP-REPORTAPP",
+                "key": "RP-REPORTAPP",
+                "text": "Reporting App",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Reporting Interface",
+                    "type": "Application",
+                    "category": "Software",
+                    "reconciliation_identity": "RI-REPORTAPP",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Reporting App",
+                    "description": "Interface for generating business reports"
+                }
+            },
+            {
+                "instance_id": "RP-BIENGINE",
+                "key": "RP-BIENGINE",
+                "text": "BI Engine",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Business Intelligence Engine",
+                    "type": "Service",
+                    "category": "Analytics",
+                    "reconciliation_identity": "RI-BIENGINE",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "BI Engine",
+                    "description": "Processes analytics and reporting data"
+                }
+            },
+            {
+                "instance_id": "RP-CLOUDDB",
+                "key": "RP-CLOUDDB",
+                "text": "Analytics Cloud Database",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Cloud Analytics DB",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-CLOUDDB",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Cloud Analytics DB",
+                    "description": "Stores analytics and reporting data"
+                }
+            },
+            {
+                "instance_id": "RP-DATAPREP",
+                "key": "RP-DATAPREP",
+                "text": "Data Preparation Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Data Preparation Microservice",
+                    "type": "Service",
+                    "category": "ETL",
+                    "reconciliation_identity": "RI-DATAPREP",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Data Prep Service",
+                    "description": "Prepares and cleans data for BI"
+                }
+            },
+            {
+                "instance_id": "RP-ARCHIVE",
+                "key": "RP-ARCHIVE",
+                "text": "Archive Storage",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Archive Storage",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-ARCHIVE",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Archive DB",
+                    "description": "Stores historical reports"
+                }
+            },
+            {
+                "instance_id": "RP-LOADBALANCER",
+                "key": "RP-LOADBALANCER",
+                "text": "Reporting Load Balancer",
+                "type": "Network",
+                "is_active": true,
+                "details": {
+                    "item": "Load Balancer",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-RP-LOADBALANCER",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Reporting LB",
+                    "description": "Distributes reporting traffic"
+                }
+            },
+            {
+                "instance_id": "RP-VM01",
+                "key": "RP-VM01",
+                "text": "Reporting VM 01",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Reporting VM",
+                    "type": "VM",
+                    "category": "Compute",
+                    "reconciliation_identity": "RI-RP-VM01",
+                    "class_id": "BMC.CORE:BMC_COMPUTINGSYSTEM",
+                    "name": "Reporting VM 01",
+                    "description": "Hosts reporting workloads"
+                }
+            },
+            {
+                "instance_id": "RP-VM02",
+                "key": "RP-VM02",
+                "text": "Reporting VM 02",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Reporting VM",
+                    "type": "VM",
+                    "category": "Compute",
+                    "reconciliation_identity": "RI-RP-VM02",
+                    "class_id": "BMC.CORE:BMC_COMPUTINGSYSTEM",
+                    "name": "Reporting VM 02",
+                    "description": "Hosts reporting workloads"
+                }
+            },
+            {
+                "instance_id": "RP-NOTIF",
+                "key": "RP-NOTIF",
+                "text": "Notification Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Notification Microservice",
+                    "type": "Service",
+                    "category": "Messaging",
+                    "reconciliation_identity": "RI-NOTIF",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Notification Service",
+                    "description": "Sends report notifications"
+                }
+            },
+            {
+                "instance_id": "RP-API",
+                "key": "RP-API",
+                "text": "Reporting API",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Reporting API Gateway",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-API",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Reporting API",
+                    "description": "API for reporting access"
+                }
+            },
+            {
+                "instance_id": "RP-CACHE",
+                "key": "RP-CACHE",
+                "text": "Report Cache",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Cache Storage",
+                    "type": "Cache",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-CACHE",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Report Cache",
+                    "description": "Caches report data"
+                }
+            },
+            {
+                "instance_id": "RP-SCHEDULER",
+                "key": "RP-SCHEDULER",
+                "text": "Report Scheduler",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Scheduler Service",
+                    "type": "Service",
+                    "category": "Automation",
+                    "reconciliation_identity": "RI-SCHEDULER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Report Scheduler",
+                    "description": "Schedules report generation"
+                }
+            },
+            {
+                "instance_id": "RP-BACKUP",
+                "key": "RP-BACKUP",
+                "text": "Backup Service",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Backup Storage",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-BACKUP",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Backup DB",
+                    "description": "Backs up report data"
+                }
+            },
+            {
+                "instance_id": "RP-LOGGER",
+                "key": "RP-LOGGER",
+                "text": "Report Logger",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Logger Service",
+                    "type": "Service",
+                    "category": "Logging",
+                    "reconciliation_identity": "RI-LOGGER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Report Logger",
+                    "description": "Logs report activities"
+                }
+            },
+            {
+                "instance_id": "RP-EXPORTER",
+                "key": "RP-EXPORTER",
+                "text": "Report Exporter",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Exporter Service",
+                    "type": "Service",
+                    "category": "Export",
+                    "reconciliation_identity": "RI-EXPORTER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Report Exporter",
+                    "description": "Exports reports to external systems"
+                }
+            },
+            {
+                "instance_id": "RP-VALIDATOR",
+                "key": "RP-VALIDATOR",
+                "text": "Report Validator",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Validator Service",
+                    "type": "Service",
+                    "category": "Validation",
+                    "reconciliation_identity": "RI-VALIDATOR",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Report Validator",
+                    "description": "Validates report data"
+                }
+            },
+            {
+                "instance_id": "RP-PROXY",
+                "key": "RP-PROXY",
+                "text": "Report Proxy",
+                "type": "Network",
+                "is_active": true,
+                "details": {
+                    "item": "Proxy Service",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-PROXY",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Report Proxy",
+                    "description": "Proxies report requests"
+                }
+            },
+            {
+                "instance_id": "RP-ALERT",
+                "key": "RP-ALERT",
+                "text": "Report Alert Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Alert Service",
+                    "type": "Service",
+                    "category": "Notification",
+                    "reconciliation_identity": "RI-ALERT",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Report Alert Service",
+                    "description": "Sends report alerts"
+                }
+            }
+        ],
+        "relations": [
+            {
+                "from": "RP-REPORTAPP",
+                "key": "REL-REPORT-BI",
+                "to": "RP-BIENGINE",
+                "name": "USES_BI_ENGINE",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-BIENGINE",
+                "key": "REL-BI-CLOUD",
+                "to": "RP-CLOUDDB",
+                "name": "STORES_IN_CLOUD",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-BIENGINE",
+                "key": "REL-BI-DATAPREP",
+                "to": "RP-DATAPREP",
+                "name": "GETS_DATA_FROM",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-DATAPREP",
+                "key": "REL-DATAPREP-CLOUD",
+                "to": "RP-CLOUDDB",
+                "name": "LOADS_TO_CLOUD",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-REPORTAPP",
+                "key": "REL-REPORT-ARCHIVE",
+                "to": "RP-ARCHIVE",
+                "name": "ARCHIVES_REPORT",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-REPORTAPP",
+                "key": "REL-REPORT-LB",
+                "to": "RP-LOADBALANCER",
+                "name": "ROUTES_TO_LB",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-LOADBALANCER",
+                "key": "REL-LB-VM01",
+                "to": "RP-VM01",
+                "name": "ROUTES_TO_VM",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-LOADBALANCER",
+                "key": "REL-LB-VM02",
+                "to": "RP-VM02",
+                "name": "ROUTES_TO_VM",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-VM01",
+                "key": "REL-VM01-BIENGINE",
+                "to": "RP-BIENGINE",
+                "name": "RUNS_BI_ENGINE",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-VM02",
+                "key": "REL-VM02-DATAPREP",
+                "to": "RP-DATAPREP",
+                "name": "RUNS_DATAPREP",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-ARCHIVE",
+                "key": "REL-ARCHIVE-CLOUDDB",
+                "to": "RP-CLOUDDB",
+                "name": "BACKUP_TO_CLOUD",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-REPORTAPP",
+                "key": "REL-REPORT-NOTIF",
+                "to": "RP-NOTIF",
+                "name": "SENDS_NOTIFICATION",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-REPORTAPP",
+                "key": "REL-REPORT-API",
+                "to": "RP-API",
+                "name": "CALLS_API",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-REPORTAPP",
+                "key": "REL-REPORT-CACHE",
+                "to": "RP-CACHE",
+                "name": "USES_CACHE",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-REPORTAPP",
+                "key": "REL-REPORT-SCHEDULER",
+                "to": "RP-SCHEDULER",
+                "name": "SCHEDULES_REPORT",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-REPORTAPP",
+                "key": "REL-REPORT-BACKUP",
+                "to": "RP-BACKUP",
+                "name": "BACKUPS_REPORT",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-API",
+                "key": "REL-API-BIENGINE",
+                "to": "RP-BIENGINE",
+                "name": "ROUTES_TO_BIENGINE",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-API",
+                "key": "REL-API-DATAPREP",
+                "to": "RP-DATAPREP",
+                "name": "ROUTES_TO_DATAPREP",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-SCHEDULER",
+                "key": "REL-SCHEDULER-BACKUP",
+                "to": "RP-BACKUP",
+                "name": "SCHEDULES_BACKUP",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-CACHE",
+                "key": "REL-CACHE-CLOUDDB",
+                "to": "RP-CLOUDDB",
+                "name": "CACHE_TO_CLOUD",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-NOTIF",
+                "key": "REL-NOTIF-REPORTAPP",
+                "to": "RP-REPORTAPP",
+                "name": "NOTIFIES_APP",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-LOGGER",
+                "key": "REL-LOGGER-REPORTAPP",
+                "to": "RP-REPORTAPP",
+                "name": "LOGS_APP",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-EXPORTER",
+                "key": "REL-EXPORTER-REPORTAPP",
+                "to": "RP-REPORTAPP",
+                "name": "EXPORTS_REPORT",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-VALIDATOR",
+                "key": "REL-VALIDATOR-REPORTAPP",
+                "to": "RP-REPORTAPP",
+                "name": "VALIDATES_REPORT",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-PROXY",
+                "key": "REL-PROXY-API",
+                "to": "RP-API",
+                "name": "PROXIES_API",
+                "two_way": "false"
+            },
+            {
+                "from": "RP-ALERT",
+                "key": "REL-ALERT-NOTIF",
+                "to": "RP-NOTIF",
+                "name": "ALERTS_NOTIFICATION",
+                "two_way": "false"
+            }
+        ]
+    },
+    "topology_auth_process": {
+        "components": [
+            {
+                "instance_id": "AU-AUTHAPP",
+                "key": "AU-AUTHAPP",
+                "text": "Auth App",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Authentication Interface",
+                    "type": "Application",
+                    "category": "Software",
+                    "reconciliation_identity": "RI-AUTHAPP",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Auth App",
+                    "description": "Handles user login and authentication"
+                }
+            },
+            {
+                "instance_id": "AU-AUTHSERVICE",
+                "key": "AU-AUTHSERVICE",
+                "text": "Auth Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Authentication Microservice",
+                    "type": "Service",
+                    "category": "Security",
+                    "reconciliation_identity": "RI-AUTHSERVICE",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Auth Service",
+                    "description": "Validates credentials and manages sessions"
+                }
+            },
+            {
+                "instance_id": "AU-USERDB",
+                "key": "AU-USERDB",
+                "text": "User Database",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "User DB",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-USERDB",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "User DB",
+                    "description": "Stores user credentials and profiles"
+                }
+            },
+            {
+                "instance_id": "AU-SESSIONCACHE",
+                "key": "AU-SESSIONCACHE",
+                "text": "Session Cache",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Session Cache",
+                    "type": "Cache",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-SESSIONCACHE",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Session Cache",
+                    "description": "Stores active user sessions"
+                }
+            },
+            {
+                "instance_id": "AU-AUDITLOG",
+                "key": "AU-AUDITLOG",
+                "text": "Audit Log Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Audit Logging Microservice",
+                    "type": "Service",
+                    "category": "Security",
+                    "reconciliation_identity": "RI-AUDITLOG",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Audit Log Service",
+                    "description": "Logs authentication events"
+                }
+            },
+            {
+                "instance_id": "AU-API",
+                "key": "AU-API",
+                "text": "Auth API Gateway",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "API Gateway",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-AUTHAPI",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Auth API",
+                    "description": "Routes auth requests"
+                }
+            },
+            {
+                "instance_id": "AU-NOTIF",
+                "key": "AU-NOTIF",
+                "text": "Auth Notification",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Notification Service",
+                    "type": "Service",
+                    "category": "Messaging",
+                    "reconciliation_identity": "RI-AUTHNOTIF",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Auth Notification",
+                    "description": "Sends auth notifications"
+                }
+            },
+            {
+                "instance_id": "AU-LOGCACHE",
+                "key": "AU-LOGCACHE",
+                "text": "Log Cache",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Cache Storage",
+                    "type": "Cache",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-LOGCACHE",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Log Cache",
+                    "description": "Caches auth logs"
+                }
+            },
+            {
+                "instance_id": "AU-SCHEDULER",
+                "key": "AU-SCHEDULER",
+                "text": "Auth Scheduler",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Scheduler Service",
+                    "type": "Service",
+                    "category": "Automation",
+                    "reconciliation_identity": "RI-AUTHSCHEDULER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Auth Scheduler",
+                    "description": "Schedules auth tasks"
+                }
+            },
+            {
+                "instance_id": "AU-BACKUP",
+                "key": "AU-BACKUP",
+                "text": "Auth Backup Service",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Backup Storage",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-AUTHBACKUP",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Auth Backup DB",
+                    "description": "Backs up auth data"
+                }
+            },
+            {
+                "instance_id": "AU-LOGGER",
+                "key": "AU-LOGGER",
+                "text": "Auth Logger",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Logger Service",
+                    "type": "Service",
+                    "category": "Logging",
+                    "reconciliation_identity": "RI-AUTHLOGGER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Auth Logger",
+                    "description": "Logs authentication activities"
+                }
+            },
+            {
+                "instance_id": "AU-EXPORTER",
+                "key": "AU-EXPORTER",
+                "text": "Auth Exporter",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Exporter Service",
+                    "type": "Service",
+                    "category": "Export",
+                    "reconciliation_identity": "RI-AUTHEXPORTER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Auth Exporter",
+                    "description": "Exports auth data"
+                }
+            },
+            {
+                "instance_id": "AU-VALIDATOR",
+                "key": "AU-VALIDATOR",
+                "text": "Auth Validator",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Validator Service",
+                    "type": "Service",
+                    "category": "Validation",
+                    "reconciliation_identity": "RI-AUTHVALIDATOR",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Auth Validator",
+                    "description": "Validates auth data"
+                }
+            },
+            {
+                "instance_id": "AU-PROXY",
+                "key": "AU-PROXY",
+                "text": "Auth Proxy",
+                "type": "Network",
+                "is_active": true,
+                "details": {
+                    "item": "Proxy Service",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-AUTHPROXY",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Auth Proxy",
+                    "description": "Proxies auth requests"
+                }
+            },
+            {
+                "instance_id": "AU-ALERT",
+                "key": "AU-ALERT",
+                "text": "Auth Alert Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Alert Service",
+                    "type": "Service",
+                    "category": "Notification",
+                    "reconciliation_identity": "RI-AUTHALERT",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Auth Alert Service",
+                    "description": "Sends auth alerts"
+                }
+            }
+        ],
+        "relations": [
+            {
+                "from": "AU-AUTHAPP",
+                "key": "REL-AUTH-APP-SERVICE",
+                "to": "AU-AUTHSERVICE",
+                "name": "CALLS_AUTH_SERVICE",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-AUTHSERVICE",
+                "key": "REL-AUTH-SERVICE-DB",
+                "to": "AU-USERDB",
+                "name": "QUERIES_USER_DB",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-AUTHSERVICE",
+                "key": "REL-AUTH-SERVICE-SESSION",
+                "to": "AU-SESSIONCACHE",
+                "name": "STORES_SESSION",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-AUTHSERVICE",
+                "key": "REL-AUTH-SERVICE-AUDIT",
+                "to": "AU-AUDITLOG",
+                "name": "LOGS_AUTH_EVENTS",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-AUDITLOG",
+                "key": "REL-AUDIT-USERDB",
+                "to": "AU-USERDB",
+                "name": "REFERENCES_USER",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-AUTHAPP",
+                "key": "REL-AUTH-NOTIF",
+                "to": "AU-NOTIF",
+                "name": "SENDS_NOTIFICATION",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-AUTHAPP",
+                "key": "REL-AUTH-API",
+                "to": "AU-API",
+                "name": "CALLS_API",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-AUTHAPP",
+                "key": "REL-AUTH-LOGCACHE",
+                "to": "AU-LOGCACHE",
+                "name": "USES_LOGCACHE",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-AUTHAPP",
+                "key": "REL-AUTH-SCHEDULER",
+                "to": "AU-SCHEDULER",
+                "name": "SCHEDULES_AUTH",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-AUTHAPP",
+                "key": "REL-AUTH-BACKUP",
+                "to": "AU-BACKUP",
+                "name": "BACKUPS_AUTH",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-API",
+                "key": "REL-API-AUTHSERVICE",
+                "to": "AU-AUTHSERVICE",
+                "name": "ROUTES_TO_AUTHSERVICE",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-SCHEDULER",
+                "key": "REL-SCHEDULER-BACKUP",
+                "to": "AU-BACKUP",
+                "name": "SCHEDULES_BACKUP",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-LOGCACHE",
+                "key": "REL-LOGCACHE-USERDB",
+                "to": "AU-USERDB",
+                "name": "CACHE_TO_USERDB",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-NOTIF",
+                "key": "REL-NOTIF-AUTHAPP",
+                "to": "AU-AUTHAPP",
+                "name": "NOTIFIES_APP",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-LOGGER",
+                "key": "REL-LOGGER-AUTHAPP",
+                "to": "AU-AUTHAPP",
+                "name": "LOGS_APP",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-EXPORTER",
+                "key": "REL-EXPORTER-AUTHAPP",
+                "to": "AU-AUTHAPP",
+                "name": "EXPORTS_AUTH",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-VALIDATOR",
+                "key": "REL-VALIDATOR-AUTHAPP",
+                "to": "AU-AUTHAPP",
+                "name": "VALIDATES_AUTH",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-PROXY",
+                "key": "REL-PROXY-API",
+                "to": "AU-API",
+                "name": "PROXIES_API",
+                "two_way": "false"
+            },
+            {
+                "from": "AU-ALERT",
+                "key": "REL-ALERT-NOTIF",
+                "to": "AU-NOTIF",
+                "name": "ALERTS_NOTIFICATION",
+                "two_way": "false"
+            }
+        ]
+    },
+    "topology_infrastructure_process": {
+        "components": [
+            {
+                "instance_id": "INF-CORE",
+                "key": "INF-CORE",
+                "text": "Core Infrastructure",
+                "type": "Core",
+                "is_active": true,
+                "details": {
+                    "item": "Physical Core",
+                    "type": "Hardware",
+                    "category": "Core",
+                    "reconciliation_identity": "RI-INF-CORE",
+                    "class_id": "BMC.CORE:BMC_COMPUTINGSYSTEM",
+                    "name": "Core Infra",
+                    "description": "Physical core infrastructure"
+                }
+            },
+            {
+                "instance_id": "INF-LB",
+                "key": "INF-LB",
+                "text": "Load Balancer",
+                "type": "Network",
+                "is_active": true,
+                "details": {
+                    "item": "Load Balancer",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-INF-LB",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Infra Load Balancer",
+                    "description": "Distributes traffic to servers"
+                }
+            },
+            {
+                "instance_id": "INF-SERVER01",
+                "key": "INF-SERVER01",
+                "text": "App Server 01",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Application Server",
+                    "type": "VM",
+                    "category": "Compute",
+                    "reconciliation_identity": "RI-INF-SERVER01",
+                    "class_id": "BMC.CORE:BMC_COMPUTINGSYSTEM",
+                    "name": "App Server 01",
+                    "description": "Hosts application workloads"
+                }
+            },
+            {
+                "instance_id": "INF-SERVER02",
+                "key": "INF-SERVER02",
+                "text": "App Server 02",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Application Server",
+                    "type": "VM",
+                    "category": "Compute",
+                    "reconciliation_identity": "RI-INF-SERVER02",
+                    "class_id": "BMC.CORE:BMC_COMPUTINGSYSTEM",
+                    "name": "App Server 02",
+                    "description": "Hosts application workloads"
+                }
+            },
+            {
+                "instance_id": "INF-DB",
+                "key": "INF-DB",
+                "text": "Infra Database",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Infra DB",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-INF-DB",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Infra DB",
+                    "description": "Stores infra data"
+                }
+            },
+            {
+                "instance_id": "INF-API",
+                "key": "INF-API",
+                "text": "Infra API Gateway",
+                "type": "Network",
+                "is_active": true,
+                "details": {
+                    "item": "API Gateway",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-INFAPI",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Infra API",
+                    "description": "Routes infra requests"
+                }
+            },
+            {
+                "instance_id": "INF-NOTIF",
+                "key": "INF-NOTIF",
+                "text": "Infra Notification",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Notification Service",
+                    "type": "Service",
+                    "category": "Messaging",
+                    "reconciliation_identity": "RI-INFNOTIF",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Infra Notification",
+                    "description": "Sends infra notifications"
+                }
+            },
+            {
+                "instance_id": "INF-CACHE",
+                "key": "INF-CACHE",
+                "text": "Infra Cache",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Cache Storage",
+                    "type": "Cache",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-INFCACHE",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Infra Cache",
+                    "description": "Caches infra data"
+                }
+            },
+            {
+                "instance_id": "INF-SCHEDULER",
+                "key": "INF-SCHEDULER",
+                "text": "Infra Scheduler",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Scheduler Service",
+                    "type": "Service",
+                    "category": "Automation",
+                    "reconciliation_identity": "RI-INFSCHEDULER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Infra Scheduler",
+                    "description": "Schedules infra tasks"
+                }
+            },
+            {
+                "instance_id": "INF-BACKUP",
+                "key": "INF-BACKUP",
+                "text": "Infra Backup Service",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Backup Storage",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-INFBACKUP",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Infra Backup DB",
+                    "description": "Backs up infra data"
+                }
+            },
+            {
+                "instance_id": "INF-LOGGER",
+                "key": "INF-LOGGER",
+                "text": "Infra Logger",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Logger Service",
+                    "type": "Service",
+                    "category": "Logging",
+                    "reconciliation_identity": "RI-INFLOGGER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Infra Logger",
+                    "description": "Logs infra activities"
+                }
+            },
+            {
+                "instance_id": "INF-EXPORTER",
+                "key": "INF-EXPORTER",
+                "text": "Infra Exporter",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Exporter Service",
+                    "type": "Service",
+                    "category": "Export",
+                    "reconciliation_identity": "RI-INFEXPORTER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Infra Exporter",
+                    "description": "Exports infra data"
+                }
+            },
+            {
+                "instance_id": "INF-VALIDATOR",
+                "key": "INF-VALIDATOR",
+                "text": "Infra Validator",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Validator Service",
+                    "type": "Service",
+                    "category": "Validation",
+                    "reconciliation_identity": "RI-INFVALIDATOR",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Infra Validator",
+                    "description": "Validates infra data"
+                }
+            },
+            {
+                "instance_id": "INF-PROXY",
+                "key": "INF-PROXY",
+                "text": "Infra Proxy",
+                "type": "Network",
+                "is_active": true,
+                "details": {
+                    "item": "Proxy Service",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-INFPROXY",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Infra Proxy",
+                    "description": "Proxies infra requests"
+                }
+            },
+            {
+                "instance_id": "INF-ALERT",
+                "key": "INF-ALERT",
+                "text": "Infra Alert Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Alert Service",
+                    "type": "Service",
+                    "category": "Notification",
+                    "reconciliation_identity": "RI-INFALERT",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Infra Alert Service",
+                    "description": "Sends infra alerts"
+                }
+            }
+        ],
+        "relations": [
+            {
+                "from": "INF-CORE",
+                "key": "REL-INF-CORE-LB",
+                "to": "INF-LB",
+                "name": "CONNECTS_TO_LB",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-LB",
+                "key": "REL-INF-LB-SERVER01",
+                "to": "INF-SERVER01",
+                "name": "ROUTES_TO_SERVER",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-LB",
+                "key": "REL-INF-LB-SERVER02",
+                "to": "INF-SERVER02",
+                "name": "ROUTES_TO_SERVER",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-SERVER01",
+                "key": "REL-INF-SERVER01-DB",
+                "to": "INF-DB",
+                "name": "STORES_DATA",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-SERVER02",
+                "key": "REL-INF-SERVER02-DB",
+                "to": "INF-DB",
+                "name": "STORES_DATA",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-CORE",
+                "key": "REL-INF-NOTIF",
+                "to": "INF-NOTIF",
+                "name": "SENDS_NOTIFICATION",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-CORE",
+                "key": "REL-INF-API",
+                "to": "INF-API",
+                "name": "CALLS_API",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-CORE",
+                "key": "REL-INF-CACHE",
+                "to": "INF-CACHE",
+                "name": "USES_CACHE",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-CORE",
+                "key": "REL-INF-SCHEDULER",
+                "to": "INF-SCHEDULER",
+                "name": "SCHEDULES_INFRA",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-CORE",
+                "key": "REL-INF-BACKUP",
+                "to": "INF-BACKUP",
+                "name": "BACKUPS_INFRA",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-API",
+                "key": "REL-API-SERVER01",
+                "to": "INF-SERVER01",
+                "name": "ROUTES_TO_SERVER01",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-API",
+                "key": "REL-API-SERVER02",
+                "to": "INF-SERVER02",
+                "name": "ROUTES_TO_SERVER02",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-SCHEDULER",
+                "key": "REL-SCHEDULER-BACKUP",
+                "to": "INF-BACKUP",
+                "name": "SCHEDULES_BACKUP",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-CACHE",
+                "key": "REL-CACHE-DB",
+                "to": "INF-DB",
+                "name": "CACHE_TO_DB",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-NOTIF",
+                "key": "REL-NOTIF-CORE",
+                "to": "INF-CORE",
+                "name": "NOTIFIES_CORE",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-LOGGER",
+                "key": "REL-LOGGER-CORE",
+                "to": "INF-CORE",
+                "name": "LOGS_CORE",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-EXPORTER",
+                "key": "REL-EXPORTER-CORE",
+                "to": "INF-CORE",
+                "name": "EXPORTS_INFRA",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-VALIDATOR",
+                "key": "REL-VALIDATOR-CORE",
+                "to": "INF-CORE",
+                "name": "VALIDATES_INFRA",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-PROXY",
+                "key": "REL-PROXY-API",
+                "to": "INF-API",
+                "name": "PROXIES_API",
+                "two_way": "false"
+            },
+            {
+                "from": "INF-ALERT",
+                "key": "REL-ALERT-NOTIF",
+                "to": "INF-NOTIF",
+                "name": "ALERTS_NOTIFICATION",
+                "two_way": "false"
+            }
+        ]
+    },
+    "topology_monitoring_process": {
+        "components": [
+            {
+                "instance_id": "MON-CORE",
+                "key": "MON-CORE",
+                "text": "Monitoring Core",
+                "type": "Core",
+                "is_active": true,
+                "details": {
+                    "item": "Monitoring Core",
+                    "type": "Hardware",
+                    "category": "Core",
+                    "reconciliation_identity": "RI-MON-CORE",
+                    "class_id": "BMC.CORE:BMC_COMPUTINGSYSTEM",
+                    "name": "Monitoring Core",
+                    "description": "Central monitoring hardware"
+                }
+            },
+            {
+                "instance_id": "MON-LB",
+                "key": "MON-LB",
+                "text": "Monitoring Load Balancer",
+                "type": "Network",
+                "is_active": true,
+                "details": {
+                    "item": "Monitoring LB",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-MON-LB",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Monitoring LB",
+                    "description": "Distributes monitoring traffic"
+                }
+            },
+            {
+                "instance_id": "MON-AGENT01",
+                "key": "MON-AGENT01",
+                "text": "Agent VM 01",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Monitoring Agent",
+                    "type": "VM",
+                    "category": "Compute",
+                    "reconciliation_identity": "RI-MON-AGENT01",
+                    "class_id": "BMC.CORE:BMC_COMPUTINGSYSTEM",
+                    "name": "Agent VM 01",
+                    "description": "Collects metrics from servers"
+                }
+            },
+            {
+                "instance_id": "MON-AGENT02",
+                "key": "MON-AGENT02",
+                "text": "Agent VM 02",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Monitoring Agent",
+                    "type": "VM",
+                    "category": "Compute",
+                    "reconciliation_identity": "RI-MON-AGENT02",
+                    "class_id": "BMC.CORE:BMC_COMPUTINGSYSTEM",
+                    "name": "Agent VM 02",
+                    "description": "Collects metrics from servers"
+                }
+            },
+            {
+                "instance_id": "MON-DB",
+                "key": "MON-DB",
+                "text": "Monitoring Database",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Monitoring DB",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-MON-DB",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Monitoring DB",
+                    "description": "Stores monitoring data"
+                }
+            },
+            {
+                "instance_id": "MON-DASHBOARD",
+                "key": "MON-DASHBOARD",
+                "text": "Monitoring Dashboard",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Dashboard App",
+                    "type": "Application",
+                    "category": "Software",
+                    "reconciliation_identity": "RI-MON-DASHBOARD",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Monitoring Dashboard",
+                    "description": "Displays monitoring metrics"
+                }
+            },
+            {
+                "instance_id": "MON-API",
+                "key": "MON-API",
+                "text": "Monitoring API Gateway",
+                "type": "Network",
+                "is_active": true,
+                "details": {
+                    "item": "API Gateway",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-MONAPI",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Monitoring API",
+                    "description": "Routes monitoring requests"
+                }
+            },
+            {
+                "instance_id": "MON-NOTIF",
+                "key": "MON-NOTIF",
+                "text": "Monitoring Notification",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Notification Service",
+                    "type": "Service",
+                    "category": "Messaging",
+                    "reconciliation_identity": "RI-MONNOTIF",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Monitoring Notification",
+                    "description": "Sends monitoring notifications"
+                }
+            },
+            {
+                "instance_id": "MON-CACHE",
+                "key": "MON-CACHE",
+                "text": "Monitoring Cache",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Cache Storage",
+                    "type": "Cache",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-MONCACHE",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Monitoring Cache",
+                    "description": "Caches monitoring data"
+                }
+            },
+            {
+                "instance_id": "MON-SCHEDULER",
+                "key": "MON-SCHEDULER",
+                "text": "Monitoring Scheduler",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Scheduler Service",
+                    "type": "Service",
+                    "category": "Automation",
+                    "reconciliation_identity": "RI-MONSCHEDULER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Monitoring Scheduler",
+                    "description": "Schedules monitoring tasks"
+                }
+            },
+            {
+                "instance_id": "MON-BACKUP",
+                "key": "MON-BACKUP",
+                "text": "Monitoring Backup Service",
+                "type": "Storage",
+                "is_active": true,
+                "details": {
+                    "item": "Backup Storage",
+                    "type": "Database",
+                    "category": "Storage",
+                    "reconciliation_identity": "RI-MONBACKUP",
+                    "class_id": "BMC.CORE:BMC_DATABASE",
+                    "name": "Monitoring Backup DB",
+                    "description": "Backs up monitoring data"
+                }
+            },
+            {
+                "instance_id": "MON-LOGGER",
+                "key": "MON-LOGGER",
+                "text": "Monitoring Logger",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Logger Service",
+                    "type": "Service",
+                    "category": "Logging",
+                    "reconciliation_identity": "RI-MONLOGGER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Monitoring Logger",
+                    "description": "Logs monitoring activities"
+                }
+            },
+            {
+                "instance_id": "MON-EXPORTER",
+                "key": "MON-EXPORTER",
+                "text": "Monitoring Exporter",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Exporter Service",
+                    "type": "Service",
+                    "category": "Export",
+                    "reconciliation_identity": "RI-MONEXPORTER",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Monitoring Exporter",
+                    "description": "Exports monitoring data"
+                }
+            },
+            {
+                "instance_id": "MON-VALIDATOR",
+                "key": "MON-VALIDATOR",
+                "text": "Monitoring Validator",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Validator Service",
+                    "type": "Service",
+                    "category": "Validation",
+                    "reconciliation_identity": "RI-MONVALIDATOR",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Monitoring Validator",
+                    "description": "Validates monitoring data"
+                }
+            },
+            {
+                "instance_id": "MON-PROXY",
+                "key": "MON-PROXY",
+                "text": "Monitoring Proxy",
+                "type": "Network",
+                "is_active": true,
+                "details": {
+                    "item": "Proxy Service",
+                    "type": "Service",
+                    "category": "Network",
+                    "reconciliation_identity": "RI-MONPROXY",
+                    "class_id": "BMC.CORE:BMC_RESOURCEPOOL",
+                    "name": "Monitoring Proxy",
+                    "description": "Proxies monitoring requests"
+                }
+            },
+            {
+                "instance_id": "MON-ALERT",
+                "key": "MON-ALERT",
+                "text": "Monitoring Alert Service",
+                "type": "Server",
+                "is_active": true,
+                "details": {
+                    "item": "Alert Service",
+                    "type": "Service",
+                    "category": "Notification",
+                    "reconciliation_identity": "RI-MONALERT",
+                    "class_id": "BMC.CORE:BMC_APPLICATION",
+                    "name": "Monitoring Alert Service",
+                    "description": "Sends monitoring alerts"
+                }
+            }
+        ],
+        "relations": [
+            {
+                "from": "MON-CORE",
+                "key": "REL-MON-CORE-LB",
+                "to": "MON-LB",
+                "name": "CONNECTS_TO_LB",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-LB",
+                "key": "REL-MON-LB-AGENT01",
+                "to": "MON-AGENT01",
+                "name": "ROUTES_TO_AGENT",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-LB",
+                "key": "REL-MON-LB-AGENT02",
+                "to": "MON-AGENT02",
+                "name": "ROUTES_TO_AGENT",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-AGENT01",
+                "key": "REL-MON-AGENT01-DB",
+                "to": "MON-DB",
+                "name": "STORES_METRICS",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-AGENT02",
+                "key": "REL-MON-AGENT02-DB",
+                "to": "MON-DB",
+                "name": "STORES_METRICS",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-DASHBOARD",
+                "key": "REL-MON-DASHBOARD-DB",
+                "to": "MON-DB",
+                "name": "QUERIES_METRICS",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-CORE",
+                "key": "REL-MON-NOTIF",
+                "to": "MON-NOTIF",
+                "name": "SENDS_NOTIFICATION",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-CORE",
+                "key": "REL-MON-API",
+                "to": "MON-API",
+                "name": "CALLS_API",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-CORE",
+                "key": "REL-MON-CACHE",
+                "to": "MON-CACHE",
+                "name": "USES_CACHE",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-CORE",
+                "key": "REL-MON-SCHEDULER",
+                "to": "MON-SCHEDULER",
+                "name": "SCHEDULES_MONITORING",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-CORE",
+                "key": "REL-MON-BACKUP",
+                "to": "MON-BACKUP",
+                "name": "BACKUPS_MONITORING",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-API",
+                "key": "REL-API-AGENT01",
+                "to": "MON-AGENT01",
+                "name": "ROUTES_TO_AGENT01",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-API",
+                "key": "REL-API-AGENT02",
+                "to": "MON-AGENT02",
+                "name": "ROUTES_TO_AGENT02",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-SCHEDULER",
+                "key": "REL-SCHEDULER-BACKUP",
+                "to": "MON-BACKUP",
+                "name": "SCHEDULES_BACKUP",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-CACHE",
+                "key": "REL-CACHE-DB",
+                "to": "MON-DB",
+                "name": "CACHE_TO_DB",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-NOTIF",
+                "key": "REL-NOTIF-CORE",
+                "to": "MON-CORE",
+                "name": "NOTIFIES_CORE",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-LOGGER",
+                "key": "REL-LOGGER-CORE",
+                "to": "MON-CORE",
+                "name": "LOGS_CORE",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-EXPORTER",
+                "key": "REL-EXPORTER-CORE",
+                "to": "MON-CORE",
+                "name": "EXPORTS_MONITORING",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-VALIDATOR",
+                "key": "REL-VALIDATOR-CORE",
+                "to": "MON-CORE",
+                "name": "VALIDATES_MONITORING",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-PROXY",
+                "key": "REL-PROXY-API",
+                "to": "MON-API",
+                "name": "PROXIES_API",
+                "two_way": "false"
+            },
+            {
+                "from": "MON-ALERT",
+                "key": "REL-ALERT-NOTIF",
+                "to": "MON-NOTIF",
+                "name": "ALERTS_NOTIFICATION",
+                "two_way": "false"
+            }
+        ]
+    }
+}

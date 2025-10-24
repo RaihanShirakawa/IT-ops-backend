@@ -1,0 +1,280 @@
+@use '@carbon/react/scss/colors';
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/react/scss/type' as *;
+@use '@carbon/react/scss/breakpoint' as *;
+@use '@carbon/react';
+
+.cds--progress-line {
+    width: -webkit-fill-available !important;
+}
+
+.cds--progress-step {
+    width: 30rem !important;
+}
+
+.cds--tabs {
+    justify-content: center !important;
+    font-family: "Myriad Pro", sans-serif, sans-serif;
+}
+
+.banner-container {
+    background-image: url('../../assets/banner.png');
+    background-size: contain; /* or 'cover' depending on your needs */
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 40vh; /* Set a fixed height if known */
+    position: relative;
+}
+
+.grey-text {
+    color: var(--Text-text-secondary, #525252);
+    font-family: "Myriad Pro", sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    letter-spacing: 0.16px;
+}
+
+.title-text {
+    color: #000;
+    font-family: "Myriad Pro Bold", sans-serif;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 36px; /* 100% */
+    letter-spacing: 0.16px;
+}
+
+.upload-document-container {
+    margin: 2rem 2rem 2rem 5rem;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid var(--Border-border-subtle-00, #E0E0E0);
+    background: #FFF;
+}
+
+.blue-title-text {
+    color: #1868AB;
+    font-family: "Myriad Pro Bold", sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px; /* 228.571% */
+    letter-spacing: 1.4px;
+}
+
+.black-doc-upload-text {
+    color: #000;
+    font-family: "Myriad Pro Bold", sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.secondary-text {
+    color: var(--Text-text-secondary, #525252);
+    font-family: "Myriad Pro", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.upload-button-init {
+    margin-top: 1rem;
+    display: flex;
+    width: 136px;
+    height: 28px;
+    padding: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border: 1px solid var(--mandiri-blue-01, #003A70);
+    background: #FFF;
+    color: var(--mandiri-blue-01, #003A70);
+    font-family: "Myriad Pro", sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.uploaded-file-container {
+    border-radius: 4px;
+    background: var(--Default-Gray-10, #F4F4F4);
+    padding: 1rem 2rem 1rem 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.start-button {
+    display: flex;
+    width: 136px;
+    height: 28px;
+    padding: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    background: var(--mandiri-blue-dark-link, #0D2E4E);
+    color: #FFF;
+    font-family: "Myriad Pro", sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.analyze-grey {
+    color: var(--Text-text-02, #525252);
+    font-family: "Myriad Pro", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 133.333% */
+    letter-spacing: 0.32px;
+}
+
+.add-more-button {
+    margin-top: 1rem;
+    display: flex;
+    width: 136px;
+    height: 28px;
+    padding: 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border: 1px solid var(--mandiri-orange-01, #E57200);
+    background: #FFF;
+    color: var(--mandiri-orange-01, #E57200);
+    font-family: "Myriad Pro", sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.result-small-title {
+    color: #000;
+    font-family: "Myriad Pro", sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.result-small-text {
+    color: #000;
+    font-family: "Myriad Pro", sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.next-button {
+    background-color: #003A70 !important;
+}
+
+th {
+    font-family: "Myriad Pro Bold";
+}
+
+.step1-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 3rem;
+}
+
+.step1-table th,
+.step1-table td {
+    padding: 1.25rem 2.06rem;
+    border-radius: 0.25rem;
+}
+
+.step1-table th {
+    text-align: start;
+    color: #000;
+    font-family: "Myriad Pro";
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.25rem;
+    /* 142.857% */
+}
+
+.step1-table th {
+    font-family: "Myriad Pro Bold";
+    background-color: #f4f4f4;
+}
+
+.step1-table tr:hover {
+    background-color: #f5f5f5;
+}
+
+.table-p {
+    color: #000;
+    margin: 0;
+    font-family: "Myriad Pro";
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.25rem;
+    /* 142.857% */
+}
+
+.table-p-bold {
+    color: #000;
+    margin: 0;
+    font-family: "Myriad Pro Bold";
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.25rem;
+    /* 142.857% */
+}
+
+.even-row {
+    background-color: #FFF;
+}
+
+.odd-row {
+    background-color: #F4F4F4;
+}
+
+.table-text {
+    display: flex;
+    gap: 10px;
+    color: #000;
+    font-family: "Myriad Pro";
+    font-size: 0.875rem;
+    font-style: normal;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: #D0E2FF;
+    border-radius: 24px;
+    font-weight: 400;
+    line-height: 1.25rem;
+    color: var(--mandiri-blue-01, #003A70);
+}
+
+img {
+    max-width: 100%;     /* Ensures the image width doesn't exceed the container's width */
+    max-height: 100%;    /* Ensures the image height doesn't exceed the container's height */
+    object-fit: contain; /* Scales the image to fit within the container while preserving aspect ratio */
+    width: auto;         /* Allows the image to scale down in width if needed */
+    height: auto;        /* Allows the image to scale down in height if needed */
+}
+
+table {
+    border-collapse: collapse; /* Merges borders of adjacent cells */
+    border-spacing: 0;         /* Removes spacing between cells */
+    width: 100%;               /* Makes the table take up 100% of the container's width */
+    max-width: 100%;           /* Ensures the table doesn't exceed the container's width */
+    table-layout: fixed;       /* Ensures cells take up equal space or are determined by the `width` of the table */
+}
+

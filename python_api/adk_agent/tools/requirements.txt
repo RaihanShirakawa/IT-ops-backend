@@ -1,0 +1,8 @@
+requests
+# langchain
+# langchain-ibm
+# ibm-watsonx-ai
+# python-dotenv
+# ibm-watson-machine-learning
+# numpy==1.26.4
+# pandas==2.2.2

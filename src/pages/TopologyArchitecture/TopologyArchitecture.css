@@ -1,0 +1,22 @@
+/* File: TopologyArchitecture.css */
+
+.topology-architecture-container-page {
+  position: relative; /* Untuk konteks stacking jika modal membutuhkannya */
+  padding: 1rem;
+  background-color: #f4f4f4; /* Warna latar belakang halaman (opsional) */
+}
+
+.diagram-component-wrapper {
+  width: 100%;
+  height: 75vh; /* PENTING: Berikan tinggi! 'vh' adalah persentase dari tinggi viewport */
+  /* atau height: 700px; atau tinggi tetap lainnya */
+  min-height: 600px; /* Tinggi minimum agar tidak terlalu kecil */
+  border: 1px solid #e0e0e0;
+  background-color: #ffffff; /* Latar belakang area diagram */
+  overflow: hidden; /* Menjaga diagram tetap di dalam batas */
+}
+
+.diagram-component-full { /* Class yang digunakan oleh ReactDiagram */
+  width: 100%;
+  height: 100%; /* Mengambil ukuran penuh dari .diagram-component-wrapper */
+}
